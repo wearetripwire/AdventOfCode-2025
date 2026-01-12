@@ -3,11 +3,11 @@ const path = require("path");
 
 const inputPath = path.join(__dirname, "input.txt");
 const data = fs.readFileSync(inputPath, "utf8");
+const instructions = data.split("\n");
+
 let currentPos = 50;
 let count = 0;
 let rotatesPastZero = 0;
-
-const instructions = data.split("\n");
 
 for (let i = 0; i < instructions.length; i++) {
   // set direction of rotation
